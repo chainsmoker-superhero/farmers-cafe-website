@@ -2318,5 +2318,125 @@
   "Chattisgarh|Korba|Katghora APMC": [
     22.3942,
     82.5892
+  ],
+  "Bihar|Bhagalpur|Naugachiya APMC": [
+    25.2861,
+    87.1304
+  ],
+  "Chattisgarh|Balodabazar|Bhatapara APMC": [
+    21.7353,
+    81.9445
+  ],
+  "Chattisgarh|Narayanpur|Narayanpur APMC": [
+    24.0442,
+    86.6146
+  ],
+  "Chattisgarh|Surajpur|Surajpur APMC": [
+    23.3578,
+    82.9761
+  ],
+  "Gujarat|Ahmedabad|Mandal APMC": [
+    23.026,
+    72.5406
+  ],
+  "Gujarat|Amreli|Damnagar APMC": [
+    21.6951,
+    71.516
+  ],
+  "Gujarat|Narmada|Rajpipla APMC": [
+    21.8781,
+    73.504
+  ],
+  "Gujarat|Navsari|Navsari APMC": [
+    20.9524,
+    72.9324
+  ],
+  "Gujarat|Rajkot|Gondal(Veg.market Gondal) APMC": [
+    21.9722,
+    70.7955
+  ],
+  "Haryana|Hissar|Hansi APMC": [
+    29.141,
+    75.9787
+  ],
+  "Haryana|Hissar|Hissar APMC": [
+    29.7419,
+    76.4331
+  ],
+  "Haryana|Jhajar|Beri APMC": [
+    28.7194,
+    76.553
+  ],
+  "Haryana|Jind|Pillukhera APMC": [
+    29.3152,
+    76.3141
+  ],
+  "Haryana|Panipat|Madlauda APMC": [
+    29.4022,
+    76.8033
+  ],
+  "Haryana|Rewari|Rewari APMC": [
+    28.1956,
+    76.6165
+  ],
+  "Himachal Pradesh|Kullu|SMY Bhuntar": [
+    31.9977,
+    77.4933
+  ],
+  "Himachal Pradesh|Mandi|SMY Takoli": [
+    31.7952,
+    77.1899
+  ],
+  "Karnataka|Chitradurga|Hiriyur APMC": [
+    13.9443,
+    76.6167
+  ],
+  "Karnataka|Haveri|Ranebennur APMC": [
+    14.6166,
+    75.6342
+  ],
+  "Karnataka|Koppal|Kustagi APMC": [
+    15.5748,
+    76.3118
+  ],
+  "Karnataka|Vijayanagara|H.B. Halli APMC": [
+    15.0445,
+    76.2028
+  ],
+  "Keralam|Ernakulam|Kunnukara  VFPCK Market": [
+    10.1552,
+    76.2952
+  ],
+  "Keralam|Ernakulam|Puthenvelikkara  VFPCK Market": [
+    10.1864,
+    76.2453
+  ],
+  "Keralam|Kollam|Anchal Market": [
+    8.9296,
+    76.9085
+  ],
+  "Keralam|Kollam|Anchal VFPCK Market": [
+    8.9471,
+    76.8925
+  ],
+  "Keralam|Kollam|Inchakkad VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Kollam|Kalluvathukkal VFPCK Market": [
+    8.8329,
+    76.7454
+  ],
+  "Keralam|Kollam|Keralapuram VFPCK Market": [
+    8.9413,
+    76.6581
+  ],
+  "Keralam|Kollam|Nedumpaikulam  VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Kollam|Punalur VFPCK Market": [
+    8.9471,
+    76.8925
   ]
 }
