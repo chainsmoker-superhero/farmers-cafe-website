@@ -2678,5 +2678,125 @@
   "Gujarat|Bhavnagar|Mahuva(Station Road) APMC": [
     21.6758,
     72.149
+  ],
+  "Chattisgarh|Bilaspur|Bilha APMC": [
+    21.9894,
+    82.1099
+  ],
+  "Chattisgarh|Dantewada|Gidam APMC": [
+    18.8641,
+    81.3834
+  ],
+  "Chattisgarh|Janjgeer-Champa|Akaltara APMC": [
+    22.0291,
+    82.4225
+  ],
+  "Chattisgarh|Kanker|Amoda APMC": [
+    20.3788,
+    81.5779
+  ],
+  "Chattisgarh|Kanker|Bardewri APMC": [
+    20.1287,
+    80.9845
+  ],
+  "Chattisgarh|Kanker|Dudhawa APMC": [
+    20.2883,
+    81.7506
+  ],
+  "Chattisgarh|Kanker|KRISHI UPAJ MANDI SAMITI (APMC) KANKER": [
+    20.1287,
+    80.9845
+  ],
+  "Chattisgarh|Kanker|Sarona APMC": [
+    20.2816,
+    81.6514
+  ],
+  "Chattisgarh|Mahasamund|Mahasamund APMC": [
+    21.1923,
+    82.489
+  ],
+  "Chattisgarh|Raigarh|Raigarh APMC": [
+    21.8976,
+    83.3966
+  ],
+  "Chattisgarh|Sakti|Jaijaipur APMC": [
+    21.8477,
+    82.8496
+  ],
+  "Chattisgarh|Sakti|Sakti APMC": [
+    22.0212,
+    82.9601
+  ],
+  "Gujarat|Anand|Khambhat(Grain Market) APMC": [
+    22.3167,
+    72.6243
+  ],
+  "Gujarat|Anand|Umreth APMC": [
+    22.6991,
+    73.115
+  ],
+  "Gujarat|Banaskanth|Vav APMC": [
+    24.3589,
+    71.5108
+  ],
+  "Gujarat|Bhavnagar|Taleja APMC": [
+    21.7719,
+    72.1416
+  ],
+  "Gujarat|Botad|Botad APMC": [
+    22.1825,
+    71.6656
+  ],
+  "Gujarat|Botad|Botad(Bhabarkot) APMC": [
+    22.1825,
+    71.6656
+  ],
+  "Gujarat|Botad|Botad(Haddad) APMC": [
+    22.1825,
+    71.6656
+  ],
+  "Gujarat|Chhota Udaipur|Bodeliu APMC": [
+    22.2224,
+    73.7779
+  ],
+  "Gujarat|Chhota Udaipur|Hadad     APMC": [
+    22.2224,
+    73.7779
+  ],
+  "Gujarat|Chhota Udaipur|Kalediya APMC": [
+    22.0691,
+    73.7115
+  ],
+  "Gujarat|Chhota Udaipur|Modasar APMC": [
+    22.2224,
+    73.7779
+  ],
+  "Gujarat|Dahod|Dahod(Veg. Market) APMC": [
+    22.8359,
+    74.2557
+  ],
+  "Gujarat|Dahod|Davgadbaria(Piplod) APMC": [
+    22.9194,
+    74.1343
+  ],
+  "Gujarat|Dahod|Devgadhbaria APMC": [
+    22.9194,
+    74.1343
+  ],
+  "Gujarat|Dahod|Jhalod APMC": [
+    23.1006,
+    74.156
+  ],
+  "Gujarat|Dahod|Zalod(Sanjeli) APMC": [
+    22.9194,
+    74.1343
+  ],
+  "Gujarat|Devbhumi Dwarka|Bhanvad APMC": [
+    21.9294,
+    69.7849
+  ],
+  "Gujarat|Gandhinagar|Dehgam APMC": [
+    23.2041,
+    72.7695
   ]
 }

@@ -1,0 +1,1 @@
+{"commodity":"Pigs","commodity_slug":"pigs","state":"Tripura","unit":"INR/quintal","updated_at":"2026-12-04T15:23:04Z","series":{"mandi_khowai_teliamura__pigs":{"market_key":"mandi_khowai_teliamura","market":"Teliamura APMC","district":"Khowai","variety":"Pigs","points":[{"d":"2026-12-04","modal":5500.0,"min":3500.0,"max":7200.0}],"last_date":"2026-12-04","n_points":1}}}
