@@ -2798,5 +2798,125 @@
   "Gujarat|Gandhinagar|Dehgam APMC": [
     23.2041,
     72.7695
+  ],
+  "Bihar|Khagaria|Mansi Mandi APMC": [
+    25.5091,
+    86.5552
+  ],
+  "Chattisgarh|Dhamtari|Magarload APMC": [
+    20.5326,
+    81.7156
+  ],
+  "Chattisgarh|Mahasamund|Basana APMC": [
+    21.1923,
+    82.489
+  ],
+  "Gujarat|Dahod|Dahod APMC": [
+    22.8359,
+    74.2557
+  ],
+  "Gujarat|Dahod|Limkheda APMC": [
+    22.8349,
+    73.9847
+  ],
+  "Gujarat|Gandhinagar|Kalol APMC": [
+    23.2437,
+    72.5034
+  ],
+  "Gujarat|Gandhinagar|Kalol(Veg,Market,Kalol) APMC": [
+    23.2437,
+    72.5034
+  ],
+  "Gujarat|Gandhinagar|Mansa(Manas Veg Yard) APMC": [
+    23.2366,
+    72.5757
+  ],
+  "Gujarat|Gir Somnath|Veraval APMC": [
+    20.8957,
+    70.408
+  ],
+  "Gujarat|Jamnagar|Jamnagar APMC": [
+    22.4732,
+    70.0552
+  ],
+  "Gujarat|Junagarh|Bhesan APMC": [
+    21.5706,
+    70.7302
+  ],
+  "Gujarat|Mehsana|Kadi(Kadi cotton Yard) APMC": [
+    23.2976,
+    72.3299
+  ],
+  "Gujarat|Mehsana|Mehsana(Jornang) APMC": [
+    23.6013,
+    72.3742
+  ],
+  "Gujarat|Morbi|APMC HALVAD": [
+    23.0182,
+    71.1834
+  ],
+  "Gujarat|Morbi|Vankaner APMC": [
+    21.0719,
+    73.1685
+  ],
+  "Gujarat|Navsari|Bilimora APMC": [
+    20.7672,
+    72.9693
+  ],
+  "Gujarat|Panchmahals|Morva Hafad APMC": [
+    22.9474,
+    73.8348
+  ],
+  "Gujarat|Porbandar|Porbandar APMC": [
+    21.6429,
+    69.6147
+  ],
+  "Gujarat|Rajkot|Dhoraji APMC": [
+    21.722,
+    70.4443
+  ],
+  "Gujarat|Rajkot|Jasdan(Vichhiya) APMC": [
+    22.0399,
+    71.2046
+  ],
+  "Gujarat|Rajkot|Jetpur(Dist.Rajkot) APMC": [
+    21.7544,
+    70.6189
+  ],
+  "Gujarat|Rajkot|Rajkot APMC": [
+    22.3053,
+    70.8028
+  ],
+  "Gujarat|Rajkot|Rajkot(Veg.Sub Yard) APMC": [
+    22.3053,
+    70.8028
+  ],
+  "Gujarat|Sabarkantha|Himatnagar APMC": [
+    23.5971,
+    72.9588
+  ],
+  "Gujarat|Sabarkantha|Himatnagar(Veg.Market Himatnagar) APMC": [
+    23.5971,
+    72.9588
+  ],
+  "Gujarat|Sabarkantha|Malpur APMC": [
+    23.8689,
+    73.0138
+  ],
+  "Gujarat|Sabarkantha|Meghraj APMC": [
+    23.8689,
+    73.0138
+  ],
+  "Gujarat|Sabarkantha|Modasa APMC": [
+    23.4636,
+    73.2982
+  ],
+  "Gujarat|Sabarkantha|Modasa(Tintoi) APMC": [
+    23.4636,
+    73.2982
+  ],
+  "Gujarat|Sabarkantha|Vijaynagar(Kundlakap) APMC": [
+    23.8896,
+    73.0339
   ]
 }

@@ -1,0 +1,2 @@
+export DATA_GOV_API_KEY="579b464db66ec23bdd00000168e4f4fcf77d412d79c4a1eb4dc085a7"
+python scripts/update_prices.py
