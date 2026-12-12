@@ -2918,5 +2918,125 @@
   "Gujarat|Sabarkantha|Vijaynagar(Kundlakap) APMC": [
     23.8896,
     73.0339
+  ],
+  "Bihar|Muzaffarpur|Muzaffarpur APMC": [
+    26.1483,
+    85.3316
+  ],
+  "Gujarat|Surat|Songadh APMC": [
+    21.163,
+    73.5601
+  ],
+  "Gujarat|Surat|Songadh(Badarpada) APMC": [
+    21.163,
+    73.5601
+  ],
+  "Gujarat|Surat|Songadh(Umrada) APMC": [
+    21.163,
+    73.5601
+  ],
+  "Gujarat|Surat|Surat APMC": [
+    21.2095,
+    72.8317
+  ],
+  "Haryana|Ambala|Barara APMC": [
+    30.2424,
+    77.0461
+  ],
+  "Haryana|Gurgaon|Farukh Nagar APMC": [
+    28.4474,
+    76.8262
+  ],
+  "Haryana|Gurgaon|Gurgaon APMC": [
+    28.4646,
+    77.0299
+  ],
+  "Haryana|Mahendragarh-Narnaul|Narnaul APMC": [
+    28.0438,
+    76.1062
+  ],
+  "Haryana|Sirsa|Rania APMC": [
+    29.5697,
+    74.7338
+  ],
+  "Haryana|Sirsa|Rania(Jiwan nagar) APMC": [
+    29.5697,
+    74.7338
+  ],
+  "Jammu and Kashmir|Baramulla|Sopore (Nowpora) (F&V)": [
+    34.2869,
+    74.4626
+  ],
+  "Jammu and Kashmir|Kupwara|Bumhama Kupwara (F&V)": [
+    34.5105,
+    74.2687
+  ],
+  "Keralam|Alappuzha|Chengannur Market": [
+    9.3188,
+    76.6146
+  ],
+  "Keralam|Alappuzha|Harippad Market": [
+    9.2993,
+    76.4561
+  ],
+  "Keralam|Ernakulam|Kurumassery VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Idukki|Thodupuzha Market": [
+    9.8949,
+    76.7105
+  ],
+  "Keralam|Kannur|Kannur Market": [
+    11.8764,
+    75.3738
+  ],
+  "Keralam|Kollam|Valakom  VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Kozhikode(Calicut)|Palayam Market": [
+    11.2459,
+    75.7804
+  ],
+  "Keralam|Palakad|Vaniyamkulam  VFPCK Market": [
+    10.7831,
+    76.3287
+  ],
+  "Keralam|Thirssur|Alengad  VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Thirssur|Kadukutty VFPCK Market": [
+    10.2705,
+    76.3084
+  ],
+  "Keralam|Thirssur|Pananchery VFPCK Market": [
+    10.5554,
+    76.3097
+  ],
+  "Keralam|Thirssur|Varandarappilly  VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Thiruvananthapuram|Neyyatinkara Market": [
+    8.3995,
+    77.0872
+  ],
+  "Keralam|Thiruvananthapuram|Pappanchani VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Thiruvananthapuram|Parassala Market": [
+    8.3466,
+    77.1604
+  ],
+  "Madhya Pradesh|Balaghat|Mohgaon APMC": [
+    22.2125,
+    80.5546
+  ],
+  "Madhya Pradesh|Dindori|Dindori APMC": [
+    22.9071,
+    80.8847
   ]
 }
