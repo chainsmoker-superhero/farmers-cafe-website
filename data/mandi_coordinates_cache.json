@@ -3038,5 +3038,121 @@
   "Madhya Pradesh|Dindori|Dindori APMC": [
     22.9071,
     80.8847
+  ],
+  "Chattisgarh|Kanker|Korar APMC": [
+    20.317,
+    81.2709
+  ],
+  "Chattisgarh|Kanker|Sambalpur APMC": [
+    20.3042,
+    81.0351
+  ],
+  "Chattisgarh|Kanker|UPMANDI  BHANUPRATAPPUR  APMC": [
+    20.3101,
+    81.0717
+  ],
+  "Chattisgarh|Sukma|Doranpal APMC": [
+    18.2665,
+    81.2925
+  ],
+  "Chattisgarh|Sukma|Konta APMC": [
+    17.7993,
+    81.3821
+  ],
+  "Chattisgarh|Sukma|Kukanar APMC": [
+    18.6376,
+    81.7354
+  ],
+  "Chattisgarh|Sukma|Sukma APMC": [
+    18.2665,
+    81.2925
+  ],
+  "Gujarat|Kheda|Nadiad APMC": [
+    22.6896,
+    72.8714
+  ],
+  "Gujarat|Kheda|Nadiyad(Chaklasi) APMC": [
+    22.6919,
+    72.9013
+  ],
+  "Gujarat|Kheda|Nadiyad(Piplag) APMC": [
+    22.6919,
+    72.9013
+  ],
+  "Haryana|Ambala|Ambala Cantt. APMC": [
+    30.3663,
+    76.82
+  ],
+  "Haryana|Faridabad|Faridabad APMC": [
+    28.4031,
+    77.3106
+  ],
+  "Haryana|Faridabad|New Grain Market , Faridabad APMC": [
+    28.3774,
+    77.3095
+  ],
+  "Haryana|Hissar|Barwala(Hisar) APMC": [
+    29.3814,
+    75.9123
+  ],
+  "Haryana|Jind|Jullana APMC": [
+    29.3152,
+    76.3141
+  ],
+  "Haryana|Jind|Narwana APMC": [
+    29.5831,
+    76.0754
+  ],
+  "Haryana|Kaithal|Pundri APMC": [
+    29.7757,
+    76.6071
+  ],
+  "Haryana|Karnal|Asandh APMC": [
+    29.5213,
+    76.6035
+  ],
+  "Haryana|Karnal|Tarori APMC": [
+    29.7256,
+    76.9107
+  ],
+  "Haryana|Kurukshetra|Ladwa APMC": [
+    29.9928,
+    77.0468
+  ],
+  "Haryana|Mahendragarh-Narnaul|Mohindergarh APMC": [
+    28.0615,
+    76.1071
+  ],
+  "Karnataka|Belagavi|Ramdurga APMC": [
+    16.1588,
+    74.8889
+  ],
+  "Karnataka|Bengaluru South|Ramanagara APMC": [
+    12.72,
+    77.3184
+  ],
+  "Karnataka|Vijayanagara|Hospet APMC": [
+    15.2665,
+    76.3872
+  ],
+  "Keralam|Alappuzha|Kayamkulam Market": [
+    9.1772,
+    76.5013
+  ],
+  "Keralam|Ernakulam|Thuravoor VFPCK Market": [
+    10.2186,
+    76.4123
+  ],
+  "Keralam|Kannur|Thalasserry Market": [
+    11.7608,
+    75.4822
+  ],
+  "Keralam|Kollam|Chengamanad  VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Kollam|Plappally VFPCK Market": [
+    9.06,
+    76.9084
   ]
 }

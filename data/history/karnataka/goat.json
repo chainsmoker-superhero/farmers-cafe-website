@@ -1,0 +1,1 @@
+{"commodity":"Goat","commodity_slug":"goat","state":"Karnataka","unit":"INR/quintal","updated_at":"2026-12-13T15:34:21Z","series":{"mandi_belagavi_ramdurga__goat":{"market_key":"mandi_belagavi_ramdurga","market":"Ramdurga APMC","district":"Belagavi","variety":"Goat","points":[{"d":"2026-12-13","modal":6500.0,"min":3100.0,"max":8900.0}],"last_date":"2026-12-13","n_points":1}}}
