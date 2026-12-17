@@ -3274,5 +3274,125 @@
   "Gujarat|Patan|Chansama APMC": [
     23.7738,
     71.6799
+  ],
+  "Chattisgarh|Dhamtari|Dhamtari APMC": [
+    20.7085,
+    81.5481
+  ],
+  "Chattisgarh|Janjgeer-Champa|Birra Sub-Mandi": [
+    21.7566,
+    82.7748
+  ],
+  "Chattisgarh|Jashpur|Jashpur APMC": [
+    22.7703,
+    83.9708
+  ],
+  "Chattisgarh|Mahasamund|Bagbahra APMC": [
+    21.1133,
+    82.1044
+  ],
+  "Chattisgarh|Raigarh|Kharsiya APMC": [
+    22.2362,
+    83.353
+  ],
+  "Chattisgarh|Sakti|Amandula APMC": [
+    21.9123,
+    82.97
+  ],
+  "Chattisgarh|Sakti|Hasoad APMC": [
+    21.9243,
+    82.9651
+  ],
+  "Chattisgarh|Sarangarh Bilaigarh|Sariya APMC": [
+    21.5428,
+    83.1261
+  ],
+  "Gujarat|Gir Somnath|Talalagir APMC": [
+    20.9298,
+    70.7628
+  ],
+  "Gujarat|Kachchh|Anjar APMC": [
+    23.1194,
+    70.0364
+  ],
+  "Gujarat|Kachchh|Bhuj APMC": [
+    23.2472,
+    69.6683
+  ],
+  "Gujarat|Kheda|Matar APMC": [
+    22.7213,
+    72.6793
+  ],
+  "Gujarat|Mehsana|Unjha APMC": [
+    23.8041,
+    72.3897
+  ],
+  "Gujarat|Panchmahals|Gogamba APMC": [
+    22.6978,
+    73.5981
+  ],
+  "Gujarat|Panchmahals|Gogamba(Similiya) APMC": [
+    22.6978,
+    73.5981
+  ],
+  "Gujarat|Patan|Harij APMC": [
+    23.6932,
+    71.9009
+  ],
+  "Gujarat|Patan|Patan APMC": [
+    23.8505,
+    72.1133
+  ],
+  "Gujarat|Patan|Radhanpur APMC": [
+    23.8473,
+    71.5858
+  ],
+  "Gujarat|Patan|Sami APMC": [
+    23.6842,
+    71.7782
+  ],
+  "Gujarat|Patan|Siddhpur APMC": [
+    23.9183,
+    72.3682
+  ],
+  "Gujarat|Rajkot|JASDAN APMC": [
+    22.0399,
+    71.2046
+  ],
+  "Gujarat|Sabarkantha|Meghraj(Rellavada) APMC": [
+    23.8689,
+    73.0138
+  ],
+  "Gujarat|Sabarkantha|Prantij APMC": [
+    23.4372,
+    72.8518
+  ],
+  "Gujarat|Sabarkantha|Prantij(Salala) APMC": [
+    23.4372,
+    72.8518
+  ],
+  "Gujarat|Sabarkantha|Talod APMC": [
+    23.353,
+    72.9511
+  ],
+  "Gujarat|Surat|Bardoli(Kadod) APMC": [
+    21.1338,
+    73.1054
+  ],
+  "Gujarat|Surat|Mandvi APMC": [
+    21.2549,
+    73.3046
+  ],
+  "Gujarat|Surat|Vyra APMC": [
+    21.2095,
+    72.8317
+  ],
+  "Gujarat|Surendranagar|Chotila APMC": [
+    22.4244,
+    71.1992
+  ],
+  "Gujarat|Surendranagar|Dasada Patadi APMC": [
+    23.2309,
+    71.7675
   ]
 }
