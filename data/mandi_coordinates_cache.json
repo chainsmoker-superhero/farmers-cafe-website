@@ -3394,5 +3394,125 @@
   "Gujarat|Surendranagar|Dasada Patadi APMC": [
     23.2309,
     71.7675
+  ],
+  "Bihar|Bhagalpur|Bhagalpur APMC": [
+    25.2861,
+    87.1304
+  ],
+  "Gujarat|Morbi|Vankaner(Sub yard) APMC": [
+    21.0719,
+    73.1685
+  ],
+  "Keralam|Ernakulam|Perumbavoor Market": [
+    10.1148,
+    76.4778
+  ],
+  "Keralam|Kozhikode(Calicut)|Mukkom Market": [
+    11.3214,
+    75.9925
+  ],
+  "Keralam|Pathanamthitta|Ezhamkulam Market": [
+    9.145,
+    76.7694
+  ],
+  "Keralam|Thirssur|Pazhayannur VFPCK Market": [
+    10.6854,
+    76.4224
+  ],
+  "Madhya Pradesh|Anupur|Anuppur APMC": [
+    23.0346,
+    81.751
+  ],
+  "Madhya Pradesh|Khargone|Bedia APMC": [
+    22.0993,
+    75.9494
+  ],
+  "Madhya Pradesh|Rajgarh|Chhapiheda APMC": [
+    23.482,
+    76.2735
+  ],
+  "Maharashtra|Ahilyanagar|APMC Rahata": [
+    19.7171,
+    74.48
+  ],
+  "Maharashtra|Ahilyanagar|APMC Rahuri": [
+    19.4032,
+    74.6106
+  ],
+  "Maharashtra|Buldhana|APMC Buldhana": [
+    20.5628,
+    76.4087
+  ],
+  "Maharashtra|Chattrapati Sambhajinagar|APMC Chattrapati Sambhajinagar": [
+    19.8773,
+    75.339
+  ],
+  "Maharashtra|Gadchiroli|Armori(Desaiganj)": [
+    20.4467,
+    79.988
+  ],
+  "Maharashtra|Jalgaon|APMC Bhusaval": [
+    21.0473,
+    75.7881
+  ],
+  "Maharashtra|Nanded|APMC Kinwat": [
+    19.5775,
+    78.244
+  ],
+  "Maharashtra|Pune|APMC Pune": [
+    18.5214,
+    73.8545
+  ],
+  "Maharashtra|Pune|Pune(Khadiki)": [
+    18.5214,
+    73.8545
+  ],
+  "Maharashtra|Pune|Pune(Moshi)": [
+    18.5214,
+    73.8545
+  ],
+  "Maharashtra|Pune|Pune(Pimpri)": [
+    18.5214,
+    73.8545
+  ],
+  "Maharashtra|Raigad|APMC Panvel": [
+    18.9895,
+    73.1222
+  ],
+  "Maharashtra|Sangli|APMC Islampur": [
+    17.0858,
+    74.28
+  ],
+  "Maharashtra|Satara|APMC Satara": [
+    17.6883,
+    74.0042
+  ],
+  "Maharashtra|Satara|APMC Vai": [
+    17.6361,
+    74.2983
+  ],
+  "Maharashtra|Solapur|APMC Mangal Wedha": [
+    17.6642,
+    75.9295
+  ],
+  "Odisha|Angul|Pallahara APMC": [
+    21.4334,
+    85.191
+  ],
+  "Odisha|Bargarh|Padampur APMC": [
+    20.9993,
+    83.0632
+  ],
+  "Odisha|Bargarh|Sohela APMC": [
+    21.3105,
+    83.3667
+  ],
+  "Odisha|Bhadrak|Chandabali APMC": [
+    20.8288,
+    86.7478
+  ],
+  "Odisha|Bolangir|Kantabaji APMC": [
+    20.7502,
+    83.2499
   ]
 }
