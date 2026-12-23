@@ -3514,5 +3514,125 @@
   "Odisha|Bolangir|Kantabaji APMC": [
     20.7502,
     83.2499
+  ],
+  "Himachal Pradesh|Kangra|SMY Baijnath": [
+    32.0444,
+    76.7251
+  ],
+  "Keralam|Kannur|Maloor VFPCK Market": [
+    9.06,
+    76.9084
+  ],
+  "Keralam|Thiruvananthapuram|Maranelloor VFPCK Market": [
+    8.4718,
+    77.0728
+  ],
+  "Maharashtra|Nagpur|APMC Umared": [
+    21.1498,
+    79.0821
+  ],
+  "Maharashtra|Raigad|APMC Alibagh": [
+    18.4928,
+    73.1381
+  ],
+  "Maharashtra|Raigad|APMC Murud": [
+    18.2999,
+    72.9644
+  ],
+  "Maharashtra|Ratnagiri|APMC Ratnagiri (Nachane)": [
+    17.2826,
+    73.457
+  ],
+  "Odisha|Boudh|Boudh APMC": [
+    20.6407,
+    83.997
+  ],
+  "Odisha|Jharsuguda|Jharsuguda APMC": [
+    21.8019,
+    83.9714
+  ],
+  "Odisha|Kalahandi|Bhawanipatna APMC": [
+    19.9179,
+    83.174
+  ],
+  "Odisha|Sundergarh|Panposh APMC": [
+    22.1182,
+    84.0362
+  ],
+  "Punjab|Bhatinda|Rampuraphul(Nabha Mandi) APMC": [
+    30.2111,
+    74.9508
+  ],
+  "Tamil Nadu|Ariyalur|Jeyankondam (Uzhavar Sandhai )": [
+    11.1531,
+    79.2586
+  ],
+  "Tamil Nadu|Chengalpet|Guduvancheri(Uzhavar Sandhai )": [
+    12.8452,
+    80.0577
+  ],
+  "Tamil Nadu|Chengalpet|Nanganallur(Uzhavar Sandhai )": [
+    12.9801,
+    80.1849
+  ],
+  "Tamil Nadu|Coimbatore|Kurichi(Uzhavar Sandhai )": [
+    10.966,
+    76.9637
+  ],
+  "Tamil Nadu|Coimbatore|Mettupalayam(Uzhavar Sandhai )": [
+    11.3059,
+    76.9357
+  ],
+  "Tamil Nadu|Coimbatore|Pollachi(Uzhavar Sandhai )": [
+    10.6588,
+    77.0087
+  ],
+  "Tamil Nadu|Coimbatore|RSPuram(Uzhavar Sandhai )": [
+    11.0018,
+    76.9628
+  ],
+  "Tamil Nadu|Coimbatore|Singanallur(Uzhavar Sandhai )": [
+    11.0125,
+    77.0391
+  ],
+  "Tamil Nadu|Coimbatore|Sulur(Uzhavar Sandhai )": [
+    11.0131,
+    77.162
+  ],
+  "Tamil Nadu|Coimbatore|Sundarapuram(Uzhavar Sandhai )": [
+    10.9522,
+    76.9759
+  ],
+  "Tamil Nadu|Coimbatore|Vadavalli(Uzhavar Sandhai )": [
+    11.0253,
+    76.9051
+  ],
+  "Tamil Nadu|Cuddalore|Chidambaram(Uzhavar Sandhai )": [
+    11.3921,
+    79.703
+  ],
+  "Tamil Nadu|Cuddalore|Vadalur(Uzhavar Sandhai )": [
+    11.5552,
+    79.5551
+  ],
+  "Tamil Nadu|Cuddalore|Viruthachalam(Uzhavar Sandhai )": [
+    11.5202,
+    79.3396
+  ],
+  "Tamil Nadu|Dharmapuri|A.Jattihalli(Uzhavar Sandhai )": [
+    12.2876,
+    78.3252
+  ],
+  "Tamil Nadu|Dharmapuri|Dharmapuri(Uzhavar Sandhai )": [
+    12.1348,
+    78.159
+  ],
+  "Tamil Nadu|Dharmapuri|Harur(Uzhavar Sandhai )": [
+    12.1268,
+    78.3941
+  ],
+  "Tamil Nadu|Dharmapuri|Karimangalam(Uzhavar Sandhai)": [
+    12.307,
+    78.1854
   ]
 }
