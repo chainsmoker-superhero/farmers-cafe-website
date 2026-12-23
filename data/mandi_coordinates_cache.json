@@ -3634,5 +3634,125 @@
   "Tamil Nadu|Dharmapuri|Karimangalam(Uzhavar Sandhai)": [
     12.307,
     78.1854
+  ],
+  "Bihar|Samastipur|Saidpurhat APMC": [
+    25.7748,
+    85.8672
+  ],
+  "Chattisgarh|Balrampur|Bariya APMC": [
+    23.6283,
+    83.4811
+  ],
+  "Chattisgarh|Balrampur|Kusmee APMC": [
+    23.6283,
+    83.4811
+  ],
+  "Chattisgarh|Balrampur|Rajpur APMC": [
+    23.6283,
+    83.4811
+  ],
+  "Chattisgarh|Dhamtari|Kurud APMC": [
+    20.8839,
+    81.6506
+  ],
+  "Chattisgarh|Kabirdham|Pandariya APMC": [
+    22.2656,
+    81.4323
+  ],
+  "Chattisgarh|Rajnandgaon|Dongargarh APMC": [
+    21.1852,
+    80.7612
+  ],
+  "Gujarat|Narmada|Garudeshwal APMC": [
+    21.7393,
+    73.6262
+  ],
+  "Gujarat|Sabarkantha|Dhansura APMC": [
+    23.8689,
+    73.0138
+  ],
+  "Gujarat|Sabarkantha|Vadali APMC": [
+    23.955,
+    72.9915
+  ],
+  "Gujarat|Surat|Mahuva(Anaval) APMC": [
+    20.9466,
+    73.1731
+  ],
+  "Gujarat|Surendranagar|Dhragradhra APMC": [
+    22.7232,
+    71.6484
+  ],
+  "Gujarat|Surendranagar|Lakhtar APMC": [
+    22.8725,
+    71.7764
+  ],
+  "Gujarat|Surendranagar|Limdi APMC": [
+    22.92,
+    71.9771
+  ],
+  "Gujarat|The Dangs|Ahwa-Dang APMC": [
+    20.75,
+    73.75
+  ],
+  "Gujarat|Vadodara(Baroda)|Vagodiya APMC": [
+    22.2973,
+    73.1943
+  ],
+  "Gujarat|Valsad|Chikli(Khorgam) APMC": [
+    20.4322,
+    73.141
+  ],
+  "Gujarat|Valsad|Valsad APMC": [
+    20.6082,
+    72.9335
+  ],
+  "Haryana|Ambala|Mullana APMC": [
+    30.275,
+    77.0484
+  ],
+  "Haryana|Ambala|Naraingarh APMC": [
+    30.4456,
+    77.1256
+  ],
+  "Haryana|Faridabad|Ballabhgarh APMC": [
+    28.34,
+    77.3165
+  ],
+  "Haryana|Fatehabad|Fatehabad APMC": [
+    29.5359,
+    75.5753
+  ],
+  "Haryana|Fatehabad|Jakhal APMC": [
+    29.8019,
+    75.8223
+  ],
+  "Haryana|Fatehabad|Tohana(New Veg Market) APMC": [
+    29.7214,
+    75.9009
+  ],
+  "Haryana|Gurgaon|Sohna APMC": [
+    28.3242,
+    77.0849
+  ],
+  "Haryana|Jhajar|Bahadurgarh APMC": [
+    28.6933,
+    76.9332
+  ],
+  "Haryana|Jind|Safidon APMC": [
+    29.3783,
+    76.6273
+  ],
+  "Haryana|Jind|Uchana APMC": [
+    29.4884,
+    76.1481
+  ],
+  "Haryana|Kaithal|Dhand APMC": [
+    29.8792,
+    76.615
+  ],
+  "Haryana|Kaithal|Siwan APMC": [
+    29.9147,
+    76.3155
   ]
 }
