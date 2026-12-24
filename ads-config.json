@@ -48,6 +48,87 @@
       }
     },
     {
+      "id": "camp_test_wheat_demo_01",
+      "sponsor_name": "FarmerGPT Test",
+      "active": true,
+      "weight": 50,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["ALL"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["wheat", "gehu", "gehun", "kanak", "गेहूं", "गेंहू", "गेहूँ"],
+        "problem_keywords": ["yellow rust", "rust", "pila ratua", "ratua", "पीला रतुआ", "रतुआ", "fungus", "फफूंद"],
+        "negative_keywords": ["price", "mandi", "bhav", "msp", "भाव", "मंडी", "storage", "bhusa", "recipe"]
+      },
+      "creative": {
+        "title_en": "Test Wheat Shop Card (Demo)",
+        "title_hi": "परीक्षण गेहूं दुकान कार्ड (डेमो)",
+        "subtitle_en": "Internal QA test card for wheat queries (phone CTA, text-only).",
+        "subtitle_hi": "गेहूं प्रश्नों हेतु आंतरिक परीक्षण कार्ड (कॉल CTA, बिना छवि)।",
+        "image_url": "",
+        "cta_text_en": "Test Call CTA",
+        "cta_text_hi": "कॉल CTA परीक्षण करें",
+        "cta_type": "phone",
+        "cta_value": "tel:+919302268805"
+      }
+    },
+    {
+      "id": "camp_test_cotton_paddy_demo_01",
+      "sponsor_name": "FarmerGPT Test",
+      "active": true,
+      "weight": 50,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["ALL"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["cotton", "kapas", "कपास", "paddy", "rice", "dhan", "धान", "चावल"],
+        "problem_keywords": ["bollworm", "pink bollworm", "gulabi sundi", "sundi", "गुलाबी सुंडी", "सुंडी", "इल्ली", "sheath blight", "blast", "leaf blight", "stem borer", "tana chhedak", "तना छेदक", "झुलसा"],
+        "negative_keywords": ["price", "mandi", "bhav", "rate", "msp", "भाव", "मंडी", "seed", "beej", "बीज", "recipe"]
+      },
+      "creative": {
+        "title_en": "Test Crop Protection Card (Demo)",
+        "title_hi": "परीक्षण फसल सुरक्षा कार्ड (डेमो)",
+        "subtitle_en": "Internal QA test card for cotton & paddy queries (WhatsApp CTA).",
+        "subtitle_hi": "कपास व धान प्रश्नों हेतु आंतरिक परीक्षण कार्ड (व्हाट्सएप CTA)।",
+        "image_url": "",
+        "cta_text_en": "Test WhatsApp CTA",
+        "cta_text_hi": "व्हाट्सएप CTA परीक्षण करें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919302268805?text=FarmerGPT%20QA%20test"
+      }
+    },
+    {
+      "id": "camp_test_seeds_demo_01",
+      "sponsor_name": "FarmerGPT Test",
+      "active": true,
+      "weight": 50,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["ALL"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["soybean", "soyabean", "soya", "सोयाबीन", "mustard", "sarson", "rai", "सरसों", "सरसो", "राई", "tomato", "tamatar", "chilli", "chili", "mirch", "onion", "pyaj", "टमाटर", "मिर्च", "प्याज"],
+        "problem_keywords": ["seed", "seeds", "beej", "hybrid", "hybrid seed", "nursery", "variety", "germination", "sowing", "बीज", "नर्सरी", "किस्म", "बुवाई"],
+        "negative_keywords": ["price", "mandi", "bhav", "rate", "oil", "भाव", "मंडी", "तेल", "blight", "झुलसा", "recipe", "chutney"]
+      },
+      "creative": {
+        "title_en": "Test Seed Shop Card (Demo)",
+        "title_hi": "परीक्षण बीज भंडार कार्ड (डेमो)",
+        "subtitle_en": "Internal QA test card for seed & variety queries (WhatsApp CTA).",
+        "subtitle_hi": "बीज व किस्म प्रश्नों हेतु आंतरिक परीक्षण कार्ड (व्हाट्सएप CTA)।",
+        "image_url": "",
+        "cta_text_en": "Test Seed WhatsApp CTA",
+        "cta_text_hi": "बीज व्हाट्सएप CTA परीक्षण करें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919302268805?text=FarmerGPT%20seed%20QA%20test"
+      }
+    },
+    {
       "id": "camp_mp_tomato_early_blight_01",
       "sponsor_name": "AgriCare India",
       "active": false,
