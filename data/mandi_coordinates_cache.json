@@ -3754,5 +3754,125 @@
   "Haryana|Kaithal|Siwan APMC": [
     29.9147,
     76.3155
+  ],
+  "Chattisgarh|Bastar|Jagdalpur APMC": [
+    19.0871,
+    82.0236
+  ],
+  "Chattisgarh|Bilaspur|Jairamnagar APMC": [
+    22.0356,
+    82.2964
+  ],
+  "Chattisgarh|Dhamtari|Bhakhara APMC": [
+    20.8889,
+    81.5981
+  ],
+  "Chattisgarh|Mahasamund|Komakhan APMC": [
+    21.1923,
+    82.489
+  ],
+  "Chattisgarh|Mahasamund|Pirda APMC": [
+    21.1923,
+    82.489
+  ],
+  "Chattisgarh|Mahasamund|Saraypali APMC": [
+    21.1923,
+    82.489
+  ],
+  "Chattisgarh|Raipur|Neora APMC": [
+    21.2103,
+    81.6965
+  ],
+  "Gujarat|Patan|Varahi APMC": [
+    23.7912,
+    71.4437
+  ],
+  "Gujarat|Rajkot|Upleta APMC": [
+    21.7467,
+    70.2821
+  ],
+  "Gujarat|Surendranagar|Vadhvan APMC": [
+    22.7232,
+    71.6484
+  ],
+  "Gujarat|Vadodara(Baroda)|Padra APMC": [
+    22.1661,
+    72.9474
+  ],
+  "Gujarat|Vadodara(Baroda)|Vadodara(Sayajipura) APMC": [
+    22.2973,
+    73.1943
+  ],
+  "Gujarat|Valsad|Pardi APMC": [
+    20.5138,
+    72.9242
+  ],
+  "Gujarat|Valsad|Pardi(Motavagachiya) APMC": [
+    20.5138,
+    72.9242
+  ],
+  "Gujarat|Valsad|Pardi(Rohinee) APMC": [
+    20.5138,
+    72.9242
+  ],
+  "Gujarat|Valsad|Pardi(Ugvada) APMC": [
+    20.5138,
+    72.9242
+  ],
+  "Gujarat|Valsad|Pardi(Vapi) APMC": [
+    20.5138,
+    72.9242
+  ],
+  "Haryana|Ambala|Ambala City(Subji Mandi) APMC": [
+    30.3781,
+    76.7646
+  ],
+  "Haryana|Ambala|Shahzadpur APMC": [
+    30.4464,
+    77.0334
+  ],
+  "Haryana|Bhiwani|Loharu APMC": [
+    28.4271,
+    75.8032
+  ],
+  "Haryana|Fatehabad|Tohana APMC": [
+    29.7214,
+    75.9009
+  ],
+  "Haryana|Jhajar|Jhajjar APMC": [
+    28.5964,
+    76.6505
+  ],
+  "Haryana|Kaithal|Cheeka APMC": [
+    30.0457,
+    76.3343
+  ],
+  "Haryana|Karnal|Gharaunda APMC": [
+    29.5394,
+    76.9389
+  ],
+  "Haryana|Karnal|Indri APMC": [
+    29.8921,
+    77.091
+  ],
+  "Haryana|Kurukshetra|Babain APMC": [
+    30.0875,
+    76.9903
+  ],
+  "Haryana|Kurukshetra|Pehowa APMC": [
+    29.9902,
+    76.5877
+  ],
+  "Haryana|Kurukshetra|Pipli APMC": [
+    29.9767,
+    76.8924
+  ],
+  "Haryana|Kurukshetra|Shahabad APMC": [
+    30.1697,
+    76.8676
+  ],
+  "Haryana|Kurukshetra|Thanesar APMC": [
+    29.9694,
+    76.8483
   ]
 }
