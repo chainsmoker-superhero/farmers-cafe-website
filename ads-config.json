@@ -74,7 +74,7 @@
         ]
       },
       "creative": {
-        "title_en": "Azoxystrobin 23% SC for Tomato Early Blight",  
+        "title_en": "Azoxystrobin 23% SC for Tomato Early Blight",
         "title_hi": "टमाटर के अगेती झुलसा के लिए एज़ोक्सीस्ट्रोबिन 23% SC",
         "subtitle_en": "CIB&RC Reg. No. [VERIFIED_REG_NO]. Approved for tomato early blight.",
         "subtitle_hi": "CIB&RC पंजी. सं. [VERIFIED_REG_NO]। टमाटर के अगेती झुलसा के लिए अनुमोदित।",
@@ -84,7 +84,168 @@
         "cta_type": "whatsapp",
         "cta_value": "https://wa.me/919800000000?text=I%20saw%20your%20ad%20on%20FarmerGPT"
       }
+    },
+    {
+      "id": "camp_mp_wheat_rust_pesticide_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 40,
+      "start_date": "2026-12-01",
+      "end_date": "2027-04-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["MP", "UP", "HR", "PB"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["wheat", "gehu", "gehun", "kanak", "गेहूं", "गेंहू", "गेहूँ"],
+        "problem_keywords": ["yellow rust", "rust", "pila ratua", "ratua", "पीला रतुआ", "रतुआ", "fungus", "फफूंद"],
+        "negative_keywords": ["price", "mandi", "bhav", "msp", "भाव", "मंडी", "storage", "bhusa", "recipe"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Wheat Fungicide Dealer",
+        "title_hi": "[SHOP_NAME] – गेहूं फफूंदनाशक विक्रेता",
+        "subtitle_en": "Dealer Lic. [DEALER_LICENSE_NO] | CIB&RC Reg. [VERIFIED_REG_NO]. Local stock for wheat rust.",
+        "subtitle_hi": "डीलर लाइसेंस [DEALER_LICENSE_NO] | CIB&RC पंजी. [VERIFIED_REG_NO]। पीला रतुआ हेतु उपलब्ध।",
+        "image_url": "",
+        "cta_text_en": "Call Local Agri Shop",
+        "cta_text_hi": "स्थानीय कृषि केंद्र पर कॉल करें",
+        "cta_type": "phone",
+        "cta_value": "tel:+919800000000"
+      }
+    },
+    {
+      "id": "camp_mh_cotton_bollworm_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 40,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["MH", "GJ", "TS"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["cotton", "kapas", "कपास"],
+        "problem_keywords": ["bollworm", "pink bollworm", "gulabi sundi", "sundi", "गुलाबी सुंडी", "सुंडी", "इल्ली"],
+        "negative_keywords": ["price", "mandi", "bhav", "rate", "भाव", "मंडी", "seed", "beej", "बीज"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Cotton Crop Protection",
+        "title_hi": "[SHOP_NAME] – कपास कीटनाशक केंद्र",
+        "subtitle_en": "Dealer Lic. [DEALER_LICENSE_NO] | CIB&RC Reg. [VERIFIED_REG_NO]. Check approved label before use.",
+        "subtitle_hi": "डीलर लाइसेंस [DEALER_LICENSE_NO] | CIB&RC पंजी. [VERIFIED_REG_NO]। उपयोग से पहले लेबल पढ़ें।",
+        "image_url": "",
+        "cta_text_en": "WhatsApp Pesticide Dealer",
+        "cta_text_hi": "डीलर से व्हाट्सएप पर बात करें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919800000000?text=Cotton%20bollworm%20inquiry%20from%20FarmerGPT"
+      }
+    },
+    {
+      "id": "camp_up_paddy_blight_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 40,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["UP", "BR", "PB", "WB"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["paddy", "rice", "dhan", "धान", "चावल"],
+        "problem_keywords": ["sheath blight", "blast", "leaf blight", "stem borer", "tana chhedak", "तना छेदक", "झुलसा"],
+        "negative_keywords": ["price", "mandi", "bhav", "msp", "भाव", "मंडी", "biryani", "recipe", "chawal rate"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Paddy Agri Chemicals",
+        "title_hi": "[SHOP_NAME] – धान कृषि रसायन केंद्र",
+        "subtitle_en": "Dealer Lic. [DEALER_LICENSE_NO] | CIB&RC Reg. [VERIFIED_REG_NO]. Authorized local dealer.",
+        "subtitle_hi": "डीलर लाइसेंस [DEALER_LICENSE_NO] | CIB&RC पंजी. [VERIFIED_REG_NO]। अधिकृत स्थानीय विक्रेता।",
+        "image_url": "",
+        "cta_text_en": "Call Dealer",
+        "cta_text_hi": "डीलर को कॉल करें",
+        "cta_type": "phone",
+        "cta_value": "tel:+919800000000"
+      }
+    },
+    {
+      "id": "camp_mp_soybean_seeds_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 45,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["MP", "MH", "RJ"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["soybean", "soyabean", "soya", "सोयाबीन"],
+        "problem_keywords": ["seed", "seeds", "beej", "variety", "germination", "sowing", "बीज", "किस्म", "बुवाई"],
+        "negative_keywords": ["price", "mandi", "bhav", "rate", "भाव", "मंडी", "oil", "spray", "fungus", "rust"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Certified Soybean Seeds",
+        "title_hi": "[SHOP_NAME] – प्रमाणित सोयाबीन बीज भंडार",
+        "subtitle_en": "Seed Lic. [SEED_LICENSE_NO]. Ask for variety availability and germination lot details.",
+        "subtitle_hi": "बीज लाइसेंस [SEED_LICENSE_NO]। किस्म उपलब्धता व अंकुरण लॉट की जानकारी पाएं।",
+        "image_url": "",
+        "cta_text_en": "Ask Seed Store on WhatsApp",
+        "cta_text_hi": "बीज भंडार से व्हाट्सएप पर पूछें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919800000000?text=Soybean%20seed%20inquiry%20from%20FarmerGPT"
+      }
+    },
+    {
+      "id": "camp_rj_mustard_seeds_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 40,
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["RJ", "HR", "UP", "MP"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["mustard", "sarson", "rai", "सरसों", "सरसो", "राई"],
+        "problem_keywords": ["seed", "seeds", "hybrid seed", "beej", "variety", "sowing", "बीज", "किस्म", "बुवाई"],
+        "negative_keywords": ["price", "mandi", "bhav", "oil", "भाव", "मंडी", "तेल", "aphid", "mahu", "माहू"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Mustard Seeds Shop",
+        "title_hi": "[SHOP_NAME] – सरसों बीज भंडार",
+        "subtitle_en": "Seed Lic. [SEED_LICENSE_NO]. Local certified mustard seed varieties in stock.",
+        "subtitle_hi": "बीज लाइसेंस [SEED_LICENSE_NO]। स्थानीय प्रमाणित सरसों बीज किस्में उपलब्ध।",
+        "image_url": "",
+        "cta_text_en": "Contact Beej Bhandar",
+        "cta_text_hi": "बीज भंडार से संपर्क करें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919800000000?text=Mustard%20seed%20inquiry%20from%20FarmerGPT"
+      }
+    },
+    {
+      "id": "camp_all_veg_seeds_shop_01",
+      "sponsor_name": "[SHOP_NAME]",
+      "active": false,
+      "weight": 35,
+      "start_date": "2026-12-01",
+      "end_date": "2027-06-30",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["ALL"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["tomato", "tamatar", "chilli", "chili", "mirch", "onion", "pyaj", "टमाटर", "मिर्च", "प्याज"],
+        "problem_keywords": ["seed", "seeds", "beej", "hybrid", "nursery", "variety", "बीज", "नर्सरी", "किस्म"],
+        "negative_keywords": ["price", "mandi", "bhav", "rate", "भाव", "मंडी", "blight", "झुलसा", "recipe", "chutney"]
+      },
+      "creative": {
+        "title_en": "[SHOP_NAME] – Vegetable Seeds Store",
+        "title_hi": "[SHOP_NAME] – सब्जी बीज भंडार",
+        "subtitle_en": "Seed Lic. [SEED_LICENSE_NO]. Certified vegetable seeds & nursery supply.",
+        "subtitle_hi": "बीज लाइसेंस [SEED_LICENSE_NO]। प्रमाणित सब्जी बीज व नर्सरी सामग्री।",
+        "image_url": "",
+        "cta_text_en": "Call Seed Store",
+        "cta_text_hi": "बीज भंडार पर कॉल करें",
+        "cta_type": "phone",
+        "cta_value": "tel:+919800000000"
+      }
     }
   ]
 }
-
