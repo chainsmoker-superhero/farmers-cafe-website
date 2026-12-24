@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-24T00:00:00Z",
+  "global_settings": {
+    "ads_enabled": true,
+    "config_max_age_hours": 72,
+    "min_turns_between_ads": 3,
+    "max_ads_per_session": 3,
+    "chat_ad_render_delay_ms": 400
+  },
+  "campaigns": [
+    {
+      "id": "camp_mp_tomato_early_blight_01",
+      "sponsor_name": "AgriCare India",
+      "active": false,
+      "weight": 50,
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["MP", "MH", "UP"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["tomato", "tomatoes", "tamatar", "टमाटर", "टमाटरों"],
+        "problem_keywords": ["early blight", "blight", "ageti jhulsa", "jhulsa", "अगेती झुलसा", "झुलसा"],
+        "negative_keywords": [
+          "price",
+          "mandi",
+          "bhav",
+          "भाव",
+          "मंडी",
+          "recipe",
+          "chutney",
+          "late blight",
+          "pachheti",
+          "पछेती"
+        ]
+      },
+      "creative": {
+        "title_en": "Azoxystrobin 23% SC for Tomato Early Blight",  
+        "title_hi": "टमाटर के अगेती झुलसा के लिए एज़ोक्सीस्ट्रोबिन 23% SC",
+        "subtitle_en": "CIB&RC Reg. No. [VERIFIED_REG_NO]. Approved for tomato early blight.",
+        "subtitle_hi": "CIB&RC पंजी. सं. [VERIFIED_REG_NO]। टमाटर के अगेती झुलसा के लिए अनुमोदित।",
+        "image_url": "https://assets.farmerscafe.co.in/ads/camp_mp_tomato_early_blight_01.webp",
+        "cta_text_en": "Contact Authorized Dealer",
+        "cta_text_hi": "अधिकृत डीलर से संपर्क करें",
+        "cta_type": "whatsapp",
+        "cta_value": "https://wa.me/919800000000?text=I%20saw%20your%20ad%20on%20FarmerGPT"
+      }
+    }
+  ]
+}
+
