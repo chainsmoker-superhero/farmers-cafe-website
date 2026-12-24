@@ -1,0 +1,3 @@
+/ads-config.json
+  Cache-Control: public, max-age=300
+  Content-Type: application/json; charset=utf-8
