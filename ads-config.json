@@ -10,6 +10,44 @@
   },
   "campaigns": [
     {
+      "id": "camp_test_farmergpt_demo_01",
+      "sponsor_name": "FarmerGPT Test",
+      "active": true,
+      "weight": 50,
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "placement": "chat_inline",
+      "targeting": {
+        "regions": ["ALL"],
+        "languages": ["hi", "en"],
+        "crop_keywords": ["tomato", "tomatoes", "tamatar", "टमाटर", "टमाटरों"],
+        "problem_keywords": ["early blight", "blight", "ageti jhulsa", "jhulsa", "अगेती झुलसा", "झुलसा"],
+        "negative_keywords": [
+          "price",
+          "mandi",
+          "bhav",
+          "भाव",
+          "मंडी",
+          "recipe",
+          "chutney",
+          "late blight",
+          "pachheti",
+          "पछेती"
+        ]
+      },
+      "creative": {
+        "title_en": "Test Sponsored Placement (Demo)",
+        "title_hi": "परीक्षण प्रायोजित कार्ड (डेमो)",
+        "subtitle_en": "Internal QA test card for tomato early blight matching.",
+        "subtitle_hi": "टमाटर अगेती झुलसा मिलान के लिए आंतरिक परीक्षण कार्ड।",
+        "image_url": "https://www.farmerscafe.co.in/ads/camp_mp_tomato_early_blight_01.webp",
+        "cta_text_en": "Open FarmersCafe",
+        "cta_text_hi": "FarmersCafe खोलें",
+        "cta_type": "url",
+        "cta_value": "https://www.farmerscafe.co.in/"
+      }
+    },
+    {
       "id": "camp_mp_tomato_early_blight_01",
       "sponsor_name": "AgriCare India",
       "active": false,
