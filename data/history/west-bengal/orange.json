@@ -1,0 +1,1 @@
+{"commodity":"Orange","commodity_slug":"orange","state":"West Bengal","unit":"INR/quintal","updated_at":"2026-12-25T18:53:10Z","series":{"mandi_kolkata_mechua__other":{"market_key":"mandi_kolkata_mechua","market":"Mechua APMC","district":"Kolkata","variety":"Other","points":[{"d":"2026-12-25","modal":5000.0,"min":4500.0,"max":6000.0}],"last_date":"2026-12-25","n_points":1}}}
